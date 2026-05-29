@@ -1,3 +1,4 @@
+![Neon Rush 3D](IMG-20260423-WA0109.png)
 🚀 Exciting News: Announcing My Game "Neon Rush 3D Endless Speed Challenge" & The Journey Behind It!
 I am thrilled to finally share a project that I have been pouring my heart and soul into. As a solo indie game developer, creating a game from scratch is a journey filled with challenges, late nights, and immense learning—but seeing it come to life makes every single second worth it!
 🎬 Watch the Official Game Trailer here: https://youtube.com/shorts/KStdEWLIcEg?si=QJJjwNvk8O2AYB67
